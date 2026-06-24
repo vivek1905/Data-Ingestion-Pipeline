@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# Airflow runtime
+airflow.db
+airflow.cfg
+webserver_config.py
+standalone_admin_password.txt
+logs/
+*.log
+
+# OS
+.DS_Store
+*.pid
